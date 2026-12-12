@@ -1,4 +1,4 @@
-# Data_Science_Project
+# Data_Science_Projects
 Academic and practical projects.
 
 1. Predictive Maintenance using Machine Learning and AWS
